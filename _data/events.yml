@@ -2,6 +2,13 @@
 
 # List of events
 #
+
+- name: ABLeS user group meeting
+  date: 2026-12-08
+  location: Online
+  description: Join us for the upcoming ABLeS User Group Meeting featuring updates on ABLeS, infrastructure providers, and speakers showing their use cases from  University of Tasmania, University of Canberra, and Children's Cancer Institute. 
+  url: https://www.biocommons.org.au/events/ables-users
+
 - name: ABLeS user group meeting
   date: 2026-06-23
   location: Online
