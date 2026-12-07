@@ -13,13 +13,13 @@ toc: false
             <i class="fas fa-users" style="font-size: 200%; color: white;"></i><br>
             </div>
             <div class="col-lg-3 col-xl-3 col-xxl-3 col-md-6 col-sm-12 col-12 rounded" style="background-color:#5ac3b1; text-align: center; vertical-align: middle; color:white; margin:25px;  padding:10px;">
-            <span style="font-family: 'Times New Roman', Times, serif; font-size: 450%; font-weight: bold;">63</span><br><span style="font-family: 'Times New Roman', Times, serif; font-size: 200%; font-weight: bold;color:#ffffff;">Institutions</span><br>
+            <span style="font-family: 'Times New Roman', Times, serif; font-size: 450%; font-weight: bold;">52</span><br><span style="font-family: 'Times New Roman', Times, serif; font-size: 200%; font-weight: bold;color:#ffffff;">Institutions</span><br>
             <i class="fa-solid fa-building-columns" style="font-size: 200%; color: white;"></i><br>
             </div>
         </div>
         <div class="row">
             <div class="col-lg-3 col-xl-3 col-xxl-3 col-md-6 col-sm-12 col-12 rounded" style="background-color:#5ac3b1; text-align: center; vertical-align: middle; color:white; margin:25px;  padding:10px;">
-            <span style="font-family: 'Times New Roman', Times, serif; font-size: 450%; font-weight: bold;">514</span><br><span style="font-family: 'Times New Roman', Times, serif; font-size: 200%; font-weight: bold;color:#ffffff;">Users</span><br>
+            <span style="font-family: 'Times New Roman', Times, serif; font-size: 450%; font-weight: bold;">541</span><br><span style="font-family: 'Times New Roman', Times, serif; font-size: 200%; font-weight: bold;color:#ffffff;">Users</span><br>
             <i class="fa-solid fa-user" style="font-size: 200%; color: white;"></i><br>
             </div>
             <div class="col-lg-3 col-xl-3 col-xxl-3 col-md-6 col-sm-12 col-12 rounded" style="background-color:#5ac3b1; text-align: center; vertical-align: middle; color:white; margin:25px;  padding:10px;">
@@ -30,13 +30,11 @@ toc: false
     </div>
 </div>
 
-
 ## In progress projects
 
 ABLeS supports projects spanning multiple disciplines and research domains across Australia. Search the projects below to discover what’s happening across the community.
 
 {% include section-navigation-tiles.html type="ABLeS Participant" search=true col="4" %}
-
 
 ## Completed projects
 
